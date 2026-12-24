@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "mock-server-ai-mcp"
-version = "1.0.9"
+version = "1.0.10"
 readme = "README.md"
 description = "Mock Server Ai automation via MCP. Includes create mock endpoint, generate mock data, create openapi mock. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-mock-server-ai-mcp = "server:main"
-mock_server_ai_mcp = "server:main"
+mock-server-ai-mcp = "mock_server_ai_mcp.server:main"
+mock_server_ai_mcp = "mock_server_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["mock_server_ai_mcp"]

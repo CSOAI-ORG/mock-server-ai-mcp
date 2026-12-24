@@ -3,7 +3,7 @@
 Create mock API endpoint definitions with generated test data. — MEOK AI Labs."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, random, string, hashlib
 from datetime import datetime, timezone, timedelta
